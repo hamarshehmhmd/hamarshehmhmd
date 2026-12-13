@@ -1,16 +1,16 @@
 {
  "username": "hamarshehmhmd",
- "generated": "2026-12-12",
- "total": 3957,
- "active_days": 321,
- "current_streak": 97,
- "longest_streak": 97,
+ "generated": "2026-12-13",
+ "total": 3950,
+ "active_days": 317,
+ "current_streak": 98,
+ "longest_streak": 98,
  "best_day": {
   "date": "2026-11-17",
   "count": 82
  },
  "monthly": {
-  "2025-12": 82,
+  "2025-12": 72,
   "2026-01": 101,
   "2026-02": 242,
   "2026-03": 161,
@@ -22,44 +22,9 @@
   "2026-09": 397,
   "2026-10": 358,
   "2026-11": 977,
-  "2026-12": 320
+  "2026-12": 323
  },
  "days": [
-  {
-   "date": "2025-12-07",
-   "level": 1,
-   "count": 1
-  },
-  {
-   "date": "2025-12-08",
-   "level": 1,
-   "count": 2
-  },
-  {
-   "date": "2025-12-09",
-   "level": 1,
-   "count": 4
-  },
-  {
-   "date": "2025-12-10",
-   "level": 1,
-   "count": 2
-  },
-  {
-   "date": "2025-12-11",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-12",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-13",
-   "level": 1,
-   "count": 1
-  },
   {
    "date": "2025-12-14",
    "level": 1,
@@ -1878,7 +1843,12 @@
   {
    "date": "2026-12-12",
    "level": 1,
-   "count": 14
+   "count": 15
+  },
+  {
+   "date": "2026-12-13",
+   "level": 1,
+   "count": 2
   }
  ]
 }
